@@ -20,6 +20,7 @@ package org.apache.velocity.tools.generic;
  */
 
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertNotSame;
 
 import java.text.DateFormat;
 import java.text.SimpleDateFormat;
@@ -121,5 +122,21 @@ public class DateToolTests
 
         format.applyPattern("HH:mm:ss");
         assertEquals("DateTool incorrectly formatted iso format", format.format(date) + " " + TEST_TIME_ZONE.getID(), dt.format("intl_tz_time",date));
+    }
+
+    public @Test void isoTimestampFormatIsNotShared() throws Exception
+    {
+        DateTool dt = new DateTool();
+        TimeZone utc = TimeZone.getTimeZone("UTC");
+        TimeZone tokyo = TimeZone.getTimeZone("Asia/Tokyo");
+        Date date = new Date(1800000000000L);
+
+        DateFormat first = dt.getDateFormat("iso", Locale.US, utc);
+        DateFormat second = dt.getDateFormat("iso", Locale.US, tokyo);
+
+        assertNotSame("DateTool returned a shared iso timestamp format", first, second);
+        assertEquals("iso timestamp format changed by a later call", utc, first.getTimeZone());
+        assertEquals("2027-01-15T08:00:00", first.format(date));
+        assertEquals("2027-01-15T17:00:00", second.format(date));
     }
 }
