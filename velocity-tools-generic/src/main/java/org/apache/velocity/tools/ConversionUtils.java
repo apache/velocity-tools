@@ -516,7 +516,7 @@ public class ConversionUtils
                 switch (dateStyle)
                 {
                     case STYLE_ISO:
-                        df = isoTimestampFormat;
+                        df = (DateFormat)isoTimestampFormat.clone();
                         break;
                     case STYLE_ISO_TZ:
                         df = (DateFormat)isoTimestampTzFormat.clone();
