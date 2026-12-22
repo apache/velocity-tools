@@ -72,6 +72,36 @@
       <action type="add" dev="cbrisson" issue="VELTOOLS-213" due-to="Claudenw">
           EscapeTool: new apt() method.
       </action>
+      <action type="update" dev="cbrisson" issue="VELTOOLS-217">
+          BrowserTool: detection brought up to date, client hints (Sec-CH-UA headers) used when present.
+      </action>
+      <action type="fix" dev="cbrisson" due-to="Wiebren Braakman">
+          The ISO timestamp date format is no longer shared between threads.
+      </action>
+      <action type="fix" dev="cbrisson">
+          ViewToolManager no longer throws a NullPointerException when its constructor auto-configures.
+      </action>
+      <action type="fix" dev="cbrisson" issue="VELTOOLS-189">
+          VelocityLayoutServlet applies its layout again.
+      </action>
+      <action type="fix" dev="cbrisson" issue="VELTOOLS-192">
+          EasyFactoryConfiguration.addDefaultTools() no longer overwrites previously added tools.
+      </action>
+      <action type="fix" dev="cbrisson" issue="VELTOOLS-193">
+          XmlTool accepts XML comments.
+      </action>
+      <action type="add" dev="cbrisson" issue="VELTOOLS-195">
+          New NumberTool.toBoolean() method.
+      </action>
+      <action type="fix" dev="michaelo" issue="VELTOOLS-200">
+          Tools View no longer uses deprecated Velocity properties.
+      </action>
+      <action type="update" dev="cbrisson">
+          Upgraded to Velocity Engine 2.5.
+      </action>
+      <action type="update" dev="cbrisson">
+          The velocity-tools-view-jsp module is deprecated: it is removed in 4.0.
+      </action>
     </release>
     <release version="3.1" date="2021-02-27">
       <action type="fix" dev="Jackson Henry">
