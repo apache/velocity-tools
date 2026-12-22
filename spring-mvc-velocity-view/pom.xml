@@ -39,8 +39,6 @@
     <!-- Spring forces Java 17; the rest of the 4.0 line stays on ${javaVersion}=11 -->
     <javaVersion>17</javaVersion>
     <spring.version>6.2.19</spring.version>
-    <!-- Engine-side Spring glue, released with engine 2.5 (tools 4.0 won't ship before it). -->
-    <velocity-engine.version>2.5</velocity-engine.version>
   </properties>
 
   <dependencyManagement>
