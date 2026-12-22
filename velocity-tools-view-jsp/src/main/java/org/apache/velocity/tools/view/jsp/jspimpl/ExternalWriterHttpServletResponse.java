@@ -33,7 +33,9 @@ import javax.servlet.http.HttpServletResponseWrapper;
  *
  * @version $Rev: 892369 $ $Date: 2009-12-18 21:21:36 +0100 (ven, 18 dic 2009) $
  * @since 2.2.0
+ * @deprecated JSP support is removed in 4.0.
  */
+@Deprecated
 public class ExternalWriterHttpServletResponse extends
         HttpServletResponseWrapper {
 

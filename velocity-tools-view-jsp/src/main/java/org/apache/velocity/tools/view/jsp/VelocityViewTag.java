@@ -47,7 +47,9 @@ import org.apache.velocity.tools.view.VelocityView;
  * @author Nathan Bubna
  * @version $Id: VelocityViewTag.java,v 1.1 2001/08/14 00:07:39 geirm Exp $
  * @since VelocityTools 2.0
+ * @deprecated JSP support is removed in 4.0.
  */
+@Deprecated
 public class VelocityViewTag extends BodyTagSupport
 {
     public static final String DEFAULT_BODY_CONTENT_KEY = "bodyContent";

@@ -30,7 +30,9 @@ import org.apache.velocity.tools.view.ViewToolContext;
  *
  * @author Nathan Bubna
  * @version $Id: ViewContext.java 514727 2007-03-05 16:49:03Z nbubna $
+ * @deprecated JSP support is removed in 4.0.
  */
+@Deprecated
 public class JspToolContext extends ViewToolContext
 {
     public static final String PAGE_CONTEXT_KEY = "pageContext";

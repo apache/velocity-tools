@@ -21,6 +21,7 @@
 /**
  * Contains JSP-simulating classes that allows the use of a Velocity environment
  * under JSP specific classes, like tags.
+ * Deprecated: JSP support is removed in 4.0.
  */
 package org.apache.velocity.tools.view.jsp.jspimpl;
 

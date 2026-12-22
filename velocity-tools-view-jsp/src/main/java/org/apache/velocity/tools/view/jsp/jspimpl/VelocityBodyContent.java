@@ -37,7 +37,9 @@ import org.apache.velocity.runtime.parser.node.ASTBlock;
 /**
  * Publishes a block inside a Velocity directive as a {@link BodyContent}.
  *
+ * @deprecated JSP support is removed in 4.0.
  */
+@Deprecated
 public class VelocityBodyContent extends BodyContent
 {
 

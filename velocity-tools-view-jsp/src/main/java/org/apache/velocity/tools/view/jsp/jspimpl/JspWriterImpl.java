@@ -36,7 +36,9 @@ import javax.servlet.jsp.JspWriter;
  * are fixed -akv
  *
  * @author Anil K. Vijendran
+ * @deprecated JSP support is removed in 4.0.
  */
+@Deprecated
 public class JspWriterImpl extends JspWriter {
 
     private Writer out;

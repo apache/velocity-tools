@@ -45,7 +45,9 @@ import org.apache.velocity.tools.view.ViewContext;
 /**
  * Exposes a Velocity {@link Context}, a request and a response as a {@link PageContext}.
  *
+ * @deprecated JSP support is removed in 4.0.
  */
+@Deprecated
 public class VelocityPageContext extends PageContext {
 
     /**

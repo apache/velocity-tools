@@ -31,7 +31,7 @@
   <artifactId>velocity-tools-view-jsp</artifactId>
 
   <name>Apache Velocity Tools - JSP support</name>
-  <description>Enables the use of Velocity under a JSP environment.</description>
+  <description>Enables the use of Velocity under a JSP environment. Deprecated: removed in 4.0.</description>
 
   <dependencies>
     <dependency>

@@ -33,7 +33,9 @@ import org.apache.velocity.runtime.parser.node.ASTBlock;
 /**
  * Exposes a directive body block as a {@link JspFragment}, i.e. the body of SimpleTag.
  *
+ * @deprecated JSP support is removed in 4.0.
  */
+@Deprecated
 public class VelocityJspFragment extends JspFragment
 {
 

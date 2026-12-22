@@ -22,7 +22,9 @@ package org.apache.velocity.tools.view.jsp.jspimpl;
 /**
  * An exception thrown when something bad happens in JSP support for Velocity.
  *
+ * @deprecated JSP support is removed in 4.0.
  */
+@Deprecated
 public class VelocityToolsJspException extends RuntimeException
 {
 

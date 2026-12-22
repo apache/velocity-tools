@@ -20,6 +20,7 @@
  */
 /**
  * JSP support of Velocity (and vice-versa).
+ * Deprecated: JSP support is removed in 4.0.
  */
 package org.apache.velocity.tools.view.jsp;
 

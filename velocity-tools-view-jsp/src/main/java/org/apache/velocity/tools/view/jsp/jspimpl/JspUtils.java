@@ -37,7 +37,10 @@ import org.apache.velocity.runtime.parser.node.Node;
 
 /**
  * Some utilities to work with JSP.
+ *
+ * @deprecated JSP support is removed in 4.0.
  */
+@Deprecated
 public class JspUtils
 {
     /**
