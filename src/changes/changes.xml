@@ -45,6 +45,9 @@
           ResourceTool now returns null for a missing key instead of a "???key???" placeholder, so that
           strict mode throws and non-strict mode renders the reference literally (a warning is still logged).
       </action>
+      <action type="update" dev="cbrisson">
+          Removed the velocity-tools-view-jsp module, deprecated in 3.2.
+      </action>
     </release>
 
     <release version="3.2" date="TBD">
