@@ -32,7 +32,7 @@ import java.util.TreeMap;
 
 import static org.apache.velocity.tools.view.UAParser.UAEntity;
 
-import jakarta.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletRequest;
 
 import static org.easymock.EasyMock.createNiceMock;
 import static org.easymock.EasyMock.expect;
